@@ -46,7 +46,6 @@ I like taking ideas from a rough concept to something that actually runs, whethe
 ## Achievements
 
 - Built and presented projects at **KRIYA 2026 Ideathon, PSG Tech**
-- Developing multiple projects into **IEEE research papers**
 - Working on a **patent filing** around the DOSI system
 - Built and deployed a smart contract on **Polygon Amoy**
 - Built full-stack, ML, hardware, and research-oriented projects independently and in teams
